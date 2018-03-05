@@ -71,22 +71,23 @@ Your project includes a README.md file.
 * Check the "Installing" section for information specific to the programming language your project is using. 
 * In this case, we will install as per the instructions for Python. 
 
-* We will install using `pip`(`%` indicates the command line prompt) inside a virtual environment.
-* Set up a virtual environment called "bionitio_dev".
+* We will install using `pip` inside a virtual environment.
+* Set up a virtual environment called "bionitio_dev":
 ```
-% python3 -m venv bionitio_dev
+python3 -m venv bionitio_dev
 ```
 * Activate this environment:
 ```
-% source bionitio_dev/bin/activate
+source bionitio_dev/bin/activate
 ```
 * [sentence about what this means]
 * Install 
 ```
-% pip install -U /path/to/bionitio-py
+pip install -U /path/to/bionitio-py
 ```
 [replace path name?]
-[how to exit out of virtual env. and when to exit]
+[how to exit out of virtual env: `deactivate`]
+[when to exit]
 
 ## 7. Test your project
 
@@ -119,7 +120,8 @@ run the test file.
 
 ## 10. Add to project
 
-Now we want to edit this project so that it performs a particular bioinformatics task. 
+* Now we want to edit this project so that it performs a particular bioinformatics task. 
+* For example, let's count the number of bases in an input fasta file. [or ?]
 
 ### Add to the code 
 
@@ -137,11 +139,14 @@ Now we want to edit this project so that it performs a particular bioinformatics
 * just use pip to install, not the virtual env. 
 
 
-2. Into the global package database for all users:
+Into the global package database for all users:
 ```
 % pip install -U /path/to/bionitio-py
 ```
-3. Into the user package database (for the current user only):
+
+or
+
+Into the user package database (for the current user only):
 ```
 % pip install -U --user /path/to/bionitio-py
 ```
