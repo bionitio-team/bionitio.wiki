@@ -68,7 +68,7 @@ bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 
 Your project includes a README.md file. 
 * In the terminal, type in `less README.md` to display this file. 
-* Check the "Installing" section for information. 
+* Check the "Installing" section for information specific to the programming language your project is using. 
 * In this case, we will install as per the instructions for Python. 
 
 * We will install using `pip`(`%` indicates the command line prompt) inside a virtual environment.
