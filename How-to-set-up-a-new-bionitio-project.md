@@ -10,8 +10,8 @@ e.g. Python
 
 ## 4. Get the set-up script
 
-### a. curl
-### b. copy locally 
+a. curl
+b. copy locally 
 
 ## 5. Run the set-up script
 
