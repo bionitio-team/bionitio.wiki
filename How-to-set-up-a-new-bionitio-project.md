@@ -1,6 +1,6 @@
 Welcome to the bionitio wiki!
 
-To create a template for writing a new bioinformatics tool, you can set up a project using bionitio. 
+Bionitio provides a template for writing a new bioinformatics tool.
 
 ## 1. Choose a language
 
@@ -16,9 +16,14 @@ In this example, we will call our project "seq-thing"
 
 ## 3. Choose a licence 
 
+[How to choose a licence]
+[link to licence options]
 
+In this project example, we will choose the MIT License. 
 
 ## 4. Get the set-up script
+
+
 
 a. curl
 b. copy locally 
