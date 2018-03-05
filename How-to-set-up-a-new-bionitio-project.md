@@ -41,7 +41,7 @@ curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/b
  | bash -s -- -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 ```
 * `-l python` = Python
-* `-n seq-thing` = a project (and repository) called seq-analysis
+* `-n seq-analysis` = a project (and repository) called seq-analysis
 * `-c MIT` = the MIT License
 * `-g GITHUB-USERNAME` = put in your real username here
 * Enter your GitHub password if prompted
@@ -58,7 +58,7 @@ curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionit
 bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 ```
 * `-l python` = Python
-* `-n seq-thing` = a project (and repository) called seq-analysis
+* `-n seq-analysis` = a project (and repository) called seq-analysis
 * `-c MIT` = the MIT License
 * `-g GITHUB-USERNAME` = put in your real username here
 * Enter your GitHub password if prompted
