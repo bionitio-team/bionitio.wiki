@@ -4,7 +4,8 @@ Bionitio provides a template for writing a new bioinformatics tool.
 
 ## 1. Choose a language
 
-There are currently 12 languages available for setting up a bionitio project. In this example, we will use Python. 
+* There are currently 12 languages available for setting up a bionitio project. 
+* In this example, we will use Python. 
 
 ## 2. Choose a project name 
 
