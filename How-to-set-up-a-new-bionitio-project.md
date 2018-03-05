@@ -50,17 +50,19 @@ curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/b
 ### b. Or, copy the script first and then run
 
 * In the terminal (or command-line), navigate into the folder in which you wish to work. 
-* Copy the script to your local computer
-`curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh > bionitio-boot.sh`
-
-* Inspect the script to ensure you are happy with the commands it will execute on your system.
-
-* Run the script on your local computer
-`bash bionitio-boot.sh -l python -n seq-thing -c MIT -g GITHUB-USERNAME`
-
-* remember to replace GITHUB-USERNAME with your GitHub username
-
-
+* Copy the script to your local computer: type in:
+```
+curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh > bionitio-boot.sh
+```
+* Run the script on your local computer:
+```
+bash bionitio-boot.sh -l python -n seq-thing -c MIT -g GITHUB-USERNAME
+```
+* `-l python` = Python
+* `-n seq-thing` = a project (and repository) called seq-thing
+* `-c MIT` = the MIT License
+* `-g GITHUB-USERNAME` = put in your real username here
+* Enter your GitHub password if prompted
 
 ## 6. Build/install for test purposes
 
