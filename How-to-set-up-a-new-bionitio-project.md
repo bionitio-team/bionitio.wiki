@@ -66,16 +66,34 @@ bash bionitio-boot.sh -l python -n seq-thing -c MIT -g GITHUB-USERNAME
 
 ## 6. Build/install for test purposes
 
+e.g. run locally in virtual env. 
+
 ## 7. Test your project
+
+test file. 
 
 ## 8. Check GitHub setup
 
+
+
 ## 9. Check Travis testing
+
+* go to your Travis page
+* profile
+* see the new repo (if not, click the sync button or sign out/in)
+* click to tick
+* make another change in the readme, git add commit push
+* does travis work?
+* go to the main travis page (click in top left)
+* look in list of repos - this latest push should have triggered travis test
+
 
 ## 10. Add to project
 
-push
+add features to project 
 
 ## 11. Make available to others
 
+* they can install (or ask system admin to ) etc. 
+* just use pip to install, not the virtual env. 
 
