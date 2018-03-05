@@ -11,7 +11,7 @@
 
 * A good name will be informative and, ideally, unique amongst bioinformatics tools. 
 * You should not already have a repository in GitHub with this name. 
-* In this example, we will call our project "seq-thing" [Give it a name in relation to what it will do - to be decided]
+* In this example, we will call our project "seq-analysis".  
 
 ## 3. Choose a license 
 
@@ -39,10 +39,10 @@ We need:
 * Type in:
 ``` 
 curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
- | bash -s -- -l python -n seq-thing -c MIT -g GITHUB-USERNAME
+ | bash -s -- -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 ```
 * `-l python` = Python
-* `-n seq-thing` = a project (and repository) called seq-thing
+* `-n seq-thing` = a project (and repository) called seq-analysis
 * `-c MIT` = the MIT License
 * `-g GITHUB-USERNAME` = put in your real username here
 * Enter your GitHub password if prompted
@@ -56,10 +56,10 @@ curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionit
 ```
 * Run the script on your local computer:
 ```
-bash bionitio-boot.sh -l python -n seq-thing -c MIT -g GITHUB-USERNAME
+bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 ```
 * `-l python` = Python
-* `-n seq-thing` = a project (and repository) called seq-thing
+* `-n seq-thing` = a project (and repository) called seq-analysis
 * `-c MIT` = the MIT License
 * `-g GITHUB-USERNAME` = put in your real username here
 * Enter your GitHub password if prompted
