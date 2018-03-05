@@ -48,7 +48,7 @@ We need:
 
 * Inspect the script to ensure you are happy with the commands it will execute on your system.
 
-# Run the script on your local computer
+* Run the script on your local computer
 `bash bionitio-boot.sh -l python -n seq-thing -c MIT -g GITHUB-USERNAME`
 
 * remember to replace GITHUB-USERNAME with your GitHub username
