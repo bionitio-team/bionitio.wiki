@@ -78,13 +78,22 @@ test file.
 
 ## 9. Check Travis testing
 
-* go to your Travis page
-* profile
-* see the new repo (if not, click the sync button or sign out/in)
-* click to tick
-* make another change in the readme, git add commit push
-* does travis work?
-* go to the main travis page (click in top left)
+### What is Travis?
+
+* Travis is a tool that runs particular tests on your program to ensure it works. 
+* The tests run every time you push a new change to your project's GitHub repo. 
+* Your bioinitio project has been set up with with the files needed to trigger this Travis testing. 
+* These files typically include a `.travis` folder containing a file called `.travis.yml`, which specifies additional files for specifying dependencies and for running the tests.  
+
+### Check that Travis testing is working
+
+* Go to [travis-ci.org](https://travis-ci.org/) and log in
+* In the top right, click on your profile picture, select "Profile" from the drop-down menu
+* There is a list of all your repositories. If your new bionitio project repo is not listed, click the "Sync account" button at the top right (or: sign out and sign in again).
+* Click to tick next to your bionitio project repo. 
+* Go to your GitHub repo for your bionitio project. 
+* Make a minor change in the README, such as an adding extra space. Click `commit changes`. 
+* Go back to your Travis page and click `Travis CI` in the top left. Your 
 * look in list of repos - this latest push should have triggered travis test
 
 
