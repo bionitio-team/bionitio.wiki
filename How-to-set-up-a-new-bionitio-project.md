@@ -110,6 +110,21 @@ pip install -U /path/to/bionitio-py
 [overview of architecture?]
 [e.g. for python: import modules; define variables; def functions; def main function; call main if run from cmd line]
 
+### Run the project
+
+Look in the README.md file under "Usage" for how to run this particular language version of a bionitio project. 
+
+For python: 
+
+* Navigate into the bionitio project folder, and the subfolder of the same name. 
+* This contains the file `project-name.py`, which is our example is named `seq-analysis.py`
+* Run this with the "help" flag, which is `-h`:
+```
+bionitio-py -h
+```
+
+
+
 ## 8. Test your project
 
 run the test file. 
