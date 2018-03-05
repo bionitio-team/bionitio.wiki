@@ -84,6 +84,8 @@ Your project includes a README.md file.
 * Check the "Installing" section for information specific to the programming language your project is using. 
 * In this case, we will install as per the instructions for Python. 
 
+### Create a virtual environment 
+
 * We will install using `pip` inside a virtual environment.
 * Navigate to the folder in which you want to run your virtual environment [right wording?]
 * Set up a virtual environment called "bionitio_dev":
@@ -99,13 +101,14 @@ source bionitio_dev/bin/activate
 ```
 pip install -U /path/to/bionitio-py
 ```
-[replace path name?]
+[troubleshoot this]
 [how to exit out of virtual env: `deactivate`]
 [when to exit]
 
 ## 7. Test your project
 
 run the test file. 
+[from virtual env?]
 
 ## 8. Check Travis testing
 
