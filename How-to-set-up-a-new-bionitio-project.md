@@ -1,15 +1,16 @@
-Welcome to the bionitio wiki!
-
-Bionitio provides a template for writing a new bioinformatics tool.
+* Welcome to the bionitio wiki!
+* Bionitio provides a template for writing a new bioinformatics tool.
 
 ## 1. Choose a language
 
 * There are currently 12 languages available for setting up a bionitio project. 
+* Choose one of: c, clojure, cpp, haskell, java, js, perl5, python, r, ruby, rust)
 * In this example, we will use Python. 
 
 ## 2. Choose a project name 
 
 * A good name will be informative and, ideally, unique amongst bioinformatics tools. 
+* You should not already have a repository in GitHub with this name. 
 * In this example, we will call our project "seq-thing" [Give it a name in relation to what it will do - to be decided]
 
 ## 3. Choose a licence 
@@ -18,18 +19,41 @@ Bionitio provides a template for writing a new bioinformatics tool.
 * [link to licence options]
 * In this project example, we will choose the MIT License. 
 
-## 4. Get the set-up script
+## 4. Information needed to run the set-up script
+
+We need:
+
+* programming language; specified with `-l`
+* project name; specified with `-n`
+* license; specified with `-c`'
+* your GitHub username; specified with `-g` 
+
+## 5. Run the set-up script
 
 * The set-up script is a file called `bionitio-boot.sh` 
-* You can run the script directly from the web, or copy it to your computer and run from there. 
+* You can run the script directly from the web, or copy it to your computer and run from there. (Some prefer not to run `curl` for security reasons.)
 
 ### a. Run script from the web
 
+* `curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
+ | bash -s -- -l python -n seq-thing -c MIT -g GITHUB-USERNAME`
+* remember to replace GITHUB-USERNAME with your GitHub username
+
 ### b. Or, copy the script first and then run
 
+* Navigate into the folder in which you want to work. 
+
+* Copy the script to your local computer
+`curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh > bionitio-boot.sh`
+
+* Inspect the script to ensure you are happy with the commands it will execute on your system.
+
+# Run the script on your local computer
+`bash bionitio-boot.sh -l python -n seq-thing -c MIT -g GITHUB-USERNAME`
+
+* remember to replace GITHUB-USERNAME with your GitHub username
 
 
-## 5. Run the set-up script
 
 ## 6. Build/install for test purposes
 
