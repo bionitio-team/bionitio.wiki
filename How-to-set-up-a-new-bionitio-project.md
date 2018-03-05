@@ -17,7 +17,7 @@ e.g. Python
 
 ## 6. Build/install for test purposes
 
-## 7. Test
+## 7. Test your project
 
 ## 8. Check GitHub setup
 
