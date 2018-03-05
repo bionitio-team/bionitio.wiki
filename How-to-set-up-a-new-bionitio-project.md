@@ -9,24 +9,19 @@ Bionitio provides a template for writing a new bioinformatics tool.
 
 ## 2. Choose a project name 
 
-A good name will be informative and not too common. 
-
-In this example, we will call our project "seq-thing" 
-
-[Give it a name in relation to what it will do - to be decided]
+* A good name will be informative and, ideally, unique amongst bioinformatics tools. 
+* In this example, we will call our project "seq-thing" [Give it a name in relation to what it will do - to be decided]
 
 ## 3. Choose a licence 
 
-[How to choose a licence]
-[link to licence options]
-
-In this project example, we will choose the MIT License. 
+* [How to choose a licence]
+* [link to licence options]
+* In this project example, we will choose the MIT License. 
 
 ## 4. Get the set-up script
 
-The set-up script is a file called bionitio-boot.sh 
-
-You can run the script directly from the web, or copy it to your computer and run from there. 
+* The set-up script is a file called `bionitio-boot.sh` 
+* You can run the script directly from the web, or copy it to your computer and run from there. 
 
 ### a. Run script from the web
 
