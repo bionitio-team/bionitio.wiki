@@ -4,7 +4,7 @@
 ## 1. Choose a language
 
 * There are currently 12 languages available for setting up a bionitio project. 
-* Choose one of: c, clojure, cpp, haskell, java, js, perl5, python, r, ruby, rust)
+* Choose one of c, clojure, cpp, haskell, java, js, perl5, python, r, ruby, or rust.
 * In this example, we will use Python. 
 
 ## 2. Choose a project name 
