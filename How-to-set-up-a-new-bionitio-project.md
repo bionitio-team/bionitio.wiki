@@ -108,6 +108,7 @@ pip install -U /path/to/bionitio-py
 ## 7. What is in your bionitio project?
 
 [code screenshots]
+
 [what it means]
 
 ## 8. Test your project
