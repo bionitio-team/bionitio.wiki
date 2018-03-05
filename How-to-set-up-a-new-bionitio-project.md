@@ -15,8 +15,7 @@
 
 ## 3. Choose a license 
 
-* [How to choose a license]
-* [link to licence options]
+* [How to choose a license](https://choosealicense.com/)
 * In this project example, we will choose the MIT License. 
 
 ## 4. Information needed to run the set-up script
@@ -86,6 +85,7 @@ Your project includes a README.md file.
 * In this case, we will install as per the instructions for Python. 
 
 * We will install using `pip` inside a virtual environment.
+* Navigate to the folder in which you want to run your virtual environment [right wording?]
 * Set up a virtual environment called "bionitio_dev":
 ```
 python3 -m venv bionitio_dev
