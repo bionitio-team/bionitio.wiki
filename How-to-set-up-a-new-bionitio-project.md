@@ -105,12 +105,17 @@ pip install -U /path/to/bionitio-py
 [how to exit out of virtual env: `deactivate`]
 [when to exit]
 
-## 7. Test your project
+## 7. What is in your bionitio project?
+
+[code screenshots]
+[what it means]
+
+## 8. Test your project
 
 run the test file. 
 [from virtual env?]
 
-## 8. Check Travis testing
+## 9. Check Travis testing
 
 ### What is Travis?
 
@@ -125,13 +130,13 @@ run the test file.
 * In the top right, click on your profile picture, select "Profile" from the drop-down menu
 * There is a list of all your repositories. If your new bionitio project repo is not listed, click the "Sync account" button at the top right (or: sign out and sign in again).
 * Click to tick next to your bionitio project repo. 
-* Go to your GitHub repo for your bionitio project. 
+* Go to the GitHub repo for your bionitio project. 
 * Make a minor change in the README, such as an adding extra space. Click `commit changes`. 
 * Go back to your Travis page and click `Travis CI` in the top left.
 * This latest push should have triggered a Travis test.
 * [What to do if test fails]
 
-## 9. Add to project
+## 10. Add to project
 
 * Now we want to edit this project so that it performs a particular bioinformatics task. 
 * For example, let's count the number of bases in an input fasta file. [or ?]
@@ -146,10 +151,15 @@ run the test file.
 ### Test your new code
 
 * Add test to `seq-analysis_test.py`
+* run test
 
-## 10. Make available to others
+## 11. Make available to others
 
-* just use pip to install, not the virtual env. 
+[1. person git clones your project?]
+[2. person installs project dependencies from info in the README?]
+
+
+* use pip to install, not the virtual env. 
 
 
 Into the global package database for all users:
