@@ -1,12 +1,22 @@
 Welcome to the bionitio wiki!
 
+To create a template for writing a new bioinformatics tool, you can set up a project using bionitio. 
+
 ## 1. Choose a language
 
-e.g. Python 
+There are currently 12 languages available for setting up a bionitio project. In this example, we will use Python. 
 
 ## 2. Choose a project name 
 
+A good name will be informative and not too common. 
+
+In this example, we will call our project "seq-thing" 
+
+[Give it a name in relation to what it will do - to be decided]
+
 ## 3. Choose a licence 
+
+
 
 ## 4. Get the set-up script
 
