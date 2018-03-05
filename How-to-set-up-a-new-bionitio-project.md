@@ -85,11 +85,12 @@ Your project includes a README.md file.
 ```
 % pip install -U /path/to/bionitio-py
 ```
+[replace path name?]
 [how to exit out of virtual env. and when to exit]
 
 ## 7. Test your project
 
-test file. 
+run the test file. 
 
 ## 8. Check GitHub setup
 
