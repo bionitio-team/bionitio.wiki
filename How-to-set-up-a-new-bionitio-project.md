@@ -41,7 +41,9 @@ We need:
 curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
  | bash -s -- -l python -n seq-thing -c MIT -g GITHUB-USERNAME
 ```
-* We have specified the language: `l python`, the project name: `-n seq-thing`, the license: `-c MIT`, our GitHub username: `-g GITHUB-USERNAME` (remember to replace this with your real username).  
+* We have specified:
+    * the language: `l python`
+    * the project name: `-n seq-thing`, the license: `-c MIT`, our GitHub username: `-g GITHUB-USERNAME` (remember to replace this with your real username).  
 
 ### b. Or, copy the script first and then run
 
