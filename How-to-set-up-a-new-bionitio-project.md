@@ -66,6 +66,8 @@ bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 
 ## 6. Build/install for test purposes
 
+
+
 e.g. run locally in virtual env. 
 
 ## 7. Test your project
@@ -83,7 +85,7 @@ test file.
 * Travis is a tool that runs particular tests on your program to ensure it works. 
 * The tests run every time you push a new change to your project's GitHub repo. 
 * Your bioinitio project has been set up with with the files needed to trigger this Travis testing. 
-* These files typically include a `.travis` folder containing a file called `.travis.yml`, which specifies additional files for specifying dependencies and for running the tests.  
+* These files typically include a file called `.travis.yml` and a folder called `.travis`, with information about dependencies required for testing, and the tests themselves. 
 
 ### Check that Travis testing is working
 
@@ -93,16 +95,26 @@ test file.
 * Click to tick next to your bionitio project repo. 
 * Go to your GitHub repo for your bionitio project. 
 * Make a minor change in the README, such as an adding extra space. Click `commit changes`. 
-* Go back to your Travis page and click `Travis CI` in the top left. Your 
-* look in list of repos - this latest push should have triggered travis test
-
+* Go back to your Travis page and click `Travis CI` in the top left.
+* This latest push should have triggered a Travis test.
+* [What to do if test fails]
 
 ## 10. Add to project
 
-add features to project 
+Now we want to edit this project so that it performs a particular bioinformatics task. 
+
+### Add to the code 
+
+* Go to your project repo in GitHub and click on the `seq-analysis` folder. 
+* We will edit `seq-analysis.py` directly in GitHub. Click on the file name and then click on the pencil icon in the top right. 
+* (Alternatively, you can edit this locally (in your terminal) and then push the changes to your repo.)
+* [Add some python code to do task X]
+ 
+### Test your new code
+
+* Add test to `seq-analysis_test.py`
 
 ## 11. Make available to others
 
-* they can install (or ask system admin to ) etc. 
 * just use pip to install, not the virtual env. 
 
