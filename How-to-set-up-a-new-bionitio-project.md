@@ -36,12 +36,12 @@ We need:
 ### a. Run script from the web
 
 * In the terminal (or command-line), navigate into the folder in which you wish to work.
+* Type in:
 ``` 
 curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
  | bash -s -- -l python -n seq-thing -c MIT -g GITHUB-USERNAME
 ```
-
-* remember to replace GITHUB-USERNAME with your GitHub username
+* We have specified the language: `l python`, the project name: `-n seq-thing`, the license: `-c MIT`, our GitHub username: `-g GITHUB-USERNAME` (remember to replace this with your real username).  
 
 ### b. Or, copy the script first and then run
 
