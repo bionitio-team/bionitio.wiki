@@ -23,10 +23,15 @@ In this project example, we will choose the MIT License.
 
 ## 4. Get the set-up script
 
+The set-up script is a file called bionitio-boot.sh 
+
+You can run the script directly from the web, or copy it to your computer and run from there. 
+
+### a. Run script from the web
+
+### b. Or, copy the script first and then run
 
 
-a. curl
-b. copy locally 
 
 ## 5. Run the set-up script
 
