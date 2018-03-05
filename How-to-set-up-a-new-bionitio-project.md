@@ -107,9 +107,8 @@ pip install -U /path/to/bionitio-py
 
 ## 7. What is in your bionitio project?
 
-[code screenshots]
-
-[what it means]
+[overview of architecture?]
+[e.g. for python: import modules; define variables; def functions; def main function; call main if run from cmd line]
 
 ## 8. Test your project
 
