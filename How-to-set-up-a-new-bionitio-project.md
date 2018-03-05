@@ -66,9 +66,26 @@ bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 
 ## 6. Build/install for test purposes
 
+Your project includes a README.md file. 
+* In the terminal, type in `less README.md` to display this file. 
+* Check the "Installing" section for information. 
+* In this case, we will install as per the instructions for Python. 
 
-
-e.g. run locally in virtual env. 
+* We will install using `pip`(`%` indicates the command line prompt) inside a virtual environment.
+* Set up a virtual environment called "bionitio_dev".
+```
+% python3 -m venv bionitio_dev
+```
+* Activate this environment:
+```
+% source bionitio_dev/bin/activate
+```
+* [sentence about what this means]
+* Install 
+```
+% pip install -U /path/to/bionitio-py
+```
+[how to exit out of virtual env. and when to exit]
 
 ## 7. Test your project
 
@@ -118,3 +135,12 @@ Now we want to edit this project so that it performs a particular bioinformatics
 
 * just use pip to install, not the virtual env. 
 
+
+2. Into the global package database for all users:
+```
+% pip install -U /path/to/bionitio-py
+```
+3. Into the user package database (for the current user only):
+```
+% pip install -U --user /path/to/bionitio-py
+```
