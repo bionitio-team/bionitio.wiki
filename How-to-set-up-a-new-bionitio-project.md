@@ -13,9 +13,9 @@
 * You should not already have a repository in GitHub with this name. 
 * In this example, we will call our project "seq-thing" [Give it a name in relation to what it will do - to be decided]
 
-## 3. Choose a licence 
+## 3. Choose a license 
 
-* [How to choose a licence]
+* [How to choose a license]
 * [link to licence options]
 * In this project example, we will choose the MIT License. 
 
@@ -25,7 +25,7 @@ We need:
 
 * programming language; specified with `-l`
 * project name; specified with `-n`
-* license; specified with `-c`'
+* license; specified with `-c`
 * your GitHub username; specified with `-g` 
 
 ## 5. Run the set-up script
