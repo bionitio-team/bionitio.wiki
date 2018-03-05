@@ -33,7 +33,7 @@ We need:
 * The set-up script is a file called `bionitio-boot.sh` 
 * You can run the script directly from the web, or copy it to your computer and run from there. (Some prefer not to run `curl` for security reasons.)
 
-### a. Run script from the web
+### Option 1: Run script from the web
 
 * In the terminal (or command-line), navigate into the folder in which you wish to work.
 * Type in:
@@ -47,7 +47,7 @@ curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/b
 * `-g GITHUB-USERNAME` = put in your real username here
 * Enter your GitHub password if prompted
 
-### b. Or, copy the script first and then run
+### Option 2:  Copy the script first and then run
 
 * In the terminal (or command-line), navigate into the folder in which you wish to work. 
 * Copy the script to your local computer: type in:
