@@ -35,9 +35,12 @@ We need:
 
 ### a. Run script from the web
 
-* In the terminal (or command-line), navigate into the folder in which you wish to work. 
-* `curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
- | bash -s -- -l python -n seq-thing -c MIT -g GITHUB-USERNAME`
+* In the terminal (or command-line), navigate into the folder in which you wish to work.
+``` 
+curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
+ | bash -s -- -l python -n seq-thing -c MIT -g GITHUB-USERNAME
+```
+
 * remember to replace GITHUB-USERNAME with your GitHub username
 
 ### b. Or, copy the script first and then run
