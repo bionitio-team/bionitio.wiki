@@ -64,6 +64,20 @@ bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 * `-g GITHUB-USERNAME` = put in your real username here
 * Enter your GitHub password if prompted
 
+### Your project is now set up
+
+You will now have a copy of various folders and files that act as a template for a bioinformatics tool:
+
+* `README.md` is the introduction
+*  `LICENSE` is a copy of the license you specified
+* `setup.py` is 
+* the `functional_tests` folder is
+* the `seq-analysis` folder is
+
+These files exist locally on your computer, and there is also a copy in your GitHub account. 
+* If you make local changes, push to your GitHub repo. 
+* If you make changes directly in the GitHub repo, pull into your local copy. 
+
 ## 6. Build/install for test purposes
 
 Your project includes a README.md file. 
