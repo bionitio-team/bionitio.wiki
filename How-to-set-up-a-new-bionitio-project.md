@@ -107,11 +107,7 @@ pip install -U /path/to/bionitio-py
 
 run the test file. 
 
-## 8. Check GitHub setup
-
-
-
-## 9. Check Travis testing
+## 8. Check Travis testing
 
 ### What is Travis?
 
@@ -132,7 +128,7 @@ run the test file.
 * This latest push should have triggered a Travis test.
 * [What to do if test fails]
 
-## 10. Add to project
+## 9. Add to project
 
 * Now we want to edit this project so that it performs a particular bioinformatics task. 
 * For example, let's count the number of bases in an input fasta file. [or ?]
@@ -148,7 +144,7 @@ run the test file.
 
 * Add test to `seq-analysis_test.py`
 
-## 11. Make available to others
+## 10. Make available to others
 
 * just use pip to install, not the virtual env. 
 
