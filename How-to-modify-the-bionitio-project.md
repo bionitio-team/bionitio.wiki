@@ -8,24 +8,45 @@ The Bionitio tool sets up a template for tools in various languages.
 
 However, if you want to modify the actual overall Bionitio tool itself, this page provides extra instructions. 
 
-
-** In progress ** 
-
-
 ## The structure of bionitio
 
 Repository: https://github.com/bionitio-team
+
 Main folder: https://github.com/bionitio-team/bionitio
-Folders for each language: 
+
+There are also folders for each language: 
 https://github.com/bionitio-team/bionitio-c  
 https://github.com/bionitio-team/bionitio-rust
 etc. 
 
-## How to update the README for bionitio
+## How to change bionitio
+
+Clone all the folders - the main bionitio folder and then the ones for each of the languages. 
 
 ## How to update the README for each language
 
-The main folder, bionitio, is the parent folder 
+The README for each language is built from a template, plus extra language-specific information. This information is held in several files within language/readme_includes folder, such as help.md, install.md etc. 
+
+For example, installation instructions for clojure are in the bionitio-clojure/readme_includes/install.md file. 
+
+Modify these separately for each language where required. 
+
+*Note:*
+If you are adding a file, you will need to git add these files, e.g to add a file called errors.md: 
+```
+$ for file in bionitio-*; do (cd $file; git add readme_includes/errors.md) done
+```
+
+If you have modified a file only, you can git commit the changes, follow the instructions [here](https://github.com/bionitio-team/bionitio/tree/master/readme_template#how-to-update-all-the-bionitio-readmes-for-all-the-different-language-implementations).
+
+
+
+
+
+
+
+
+
 
 
 
