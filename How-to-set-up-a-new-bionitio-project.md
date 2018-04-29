@@ -1,5 +1,6 @@
-* Welcome to the bionitio wiki!
-* Bionitio provides a template for writing a new bioinformatics tool.
+Bionitio provides a template for writing a new bioinformatics tool.
+
+In this example, the `$` is the command prompt. This means you should type the text after the `$`. 
 
 ## 1. Choose a language
 
@@ -38,7 +39,7 @@ We need:
 * In the terminal (or command-line), navigate into the folder in which you wish to work.
 * Type in:
 ``` 
-curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
+$ curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh \
  | bash -s -- -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 ```
 * `-l python` = Python
@@ -52,11 +53,11 @@ curl -sSf https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/b
 * In the terminal (or command-line), navigate into the folder in which you wish to work. 
 * Copy the script to your local computer: type in:
 ```
-curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh > bionitio-boot.sh
+$ curl https://raw.githubusercontent.com/bionitio-team/bionitio/master/boot/bionitio-boot.sh > bionitio-boot.sh
 ```
 * Run the script on your local computer:
 ```
-bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
+$ bash bionitio-boot.sh -l python -n seq-analysis -c MIT -g GITHUB-USERNAME
 ```
 * `-l python` = Python
 * `-n seq-analysis` = a project (and repository) called seq-analysis
@@ -96,11 +97,11 @@ python3 -m venv bionitio_dev
 ```
 * Activate this environment:
 ```
-source bionitio_dev/bin/activate
+$ source bionitio_dev/bin/activate
 ```
 * Install 
 ```
-pip install -U /path/to/bionitio-py
+$ pip install -U /path/to/bionitio-py
 ```
 * Quitting the shell at the end of your session will deactivate this environment. You will need to `activate` again the next time you want to use the virtual environment. 
 
@@ -114,7 +115,7 @@ For python:
 * This contains the file `project-name.py`, which is our example is named `seq-analysis.py`
 * Run this with the "help" flag, which is `-h`:
 ```
-bionitio-py -h
+$ bionitio-py -h
 ```
 
 
@@ -173,12 +174,12 @@ run the test file.
 
 Into the global package database for all users:
 ```
-% pip install -U /path/to/bionitio-py
+$ pip install -U /path/to/bionitio-py
 ```
 
 or
 
 Into the user package database (for the current user only):
 ```
-% pip install -U --user /path/to/bionitio-py
+$ pip install -U --user /path/to/bionitio-py
 ```
