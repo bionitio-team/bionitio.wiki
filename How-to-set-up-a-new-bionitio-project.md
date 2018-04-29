@@ -125,6 +125,11 @@ $ bionitio-py -h
 run the test file. 
 [from virtual env?]
 
+```
+./bionitio-py functional_tests/test_data/two_sequence.fasta
+```
+
+
 ## 8. Check Travis testing
 
 ### What is Travis?
