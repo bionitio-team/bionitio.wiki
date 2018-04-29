@@ -104,8 +104,6 @@ pip install -U /path/to/bionitio-py
 ```
 * Quitting the shell at the end of your session will deactivate this environment. You will need to `activate` again the next time you want to use the virtual environment. 
 
-
-
 ### Run the project
 
 Look in the README.md file under "Usage" for how to run this particular language version of a bionitio project. 
@@ -121,12 +119,12 @@ bionitio-py -h
 
 
 
-## 8. Test your project
+## 7. Test your project
 
 run the test file. 
 [from virtual env?]
 
-## 9. Check Travis testing
+## 8. Check Travis testing
 
 ### What is Travis?
 
@@ -147,7 +145,7 @@ run the test file.
 * This latest push should have triggered a Travis test.
 * [What to do if test fails]
 
-## 10. Add to project
+## 9. Add to project
 
 * Now we want to edit this project so that it performs a particular bioinformatics task. 
 * For example, let's count the number of bases in an input fasta file. [or ?]
@@ -164,7 +162,7 @@ run the test file.
 * Add test to `seq-analysis_test.py`
 * run test
 
-## 11. Make available to others
+## 10. Make available to others
 
 [1. person git clones your project?]
 [2. person installs project dependencies from info in the README?]
