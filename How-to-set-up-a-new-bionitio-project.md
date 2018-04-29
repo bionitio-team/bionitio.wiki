@@ -17,6 +17,7 @@
 
 * [How to choose a license](https://choosealicense.com/)
 * In this project example, we will choose the MIT License. 
+* Check the license after it has been created - some licenses require you to manually enter a name and a date. 
 
 ## 4. Information needed to run the set-up script
 
@@ -86,8 +87,9 @@ Your project includes a README.md file.
 
 ### Create a virtual environment 
 
+* Note: this virtual environment information is only relevant for python.
 * We will install using `pip` inside a virtual environment.
-* Navigate to the folder in which you want to run your virtual environment [right wording?]
+* Navigate to the folder in which you want to run your virtual environment.
 * Set up a virtual environment called "bionitio_dev":
 ```
 python3 -m venv bionitio_dev
@@ -96,19 +98,13 @@ python3 -m venv bionitio_dev
 ```
 source bionitio_dev/bin/activate
 ```
-* [sentence about what this means]
 * Install 
 ```
 pip install -U /path/to/bionitio-py
 ```
-[troubleshoot this]
-[how to exit out of virtual env: `deactivate`]
-[when to exit]
+* Quitting the shell at the end of your session will deactivate this environment. You will need to `activate` again the next time you want to use the virtual environment. 
 
-## 7. What is in your bionitio project?
 
-[overview of architecture?]
-[e.g. for python: import modules; define variables; def functions; def main function; call main if run from cmd line]
 
 ### Run the project
 
