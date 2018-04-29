@@ -37,6 +37,8 @@ Or, if you already have cloned the repositories, then you can pull their updates
 ${bs}/githelper/bionitio-git.sh -c pull 
 ```
 
+Note: if you want to also clone the subfolder of functional tests, add in `--recurse-submodules` to the git clone command. [is that correct?]
+
 ## Make changes
 
 Example: making changes to the README files for each language. 
