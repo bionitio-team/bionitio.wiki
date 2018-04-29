@@ -19,11 +19,27 @@ https://github.com/bionitio-team/bionitio-c
 https://github.com/bionitio-team/bionitio-rust
 etc. 
 
-## How to change bionitio
+## Get the code
 
 Clone all the folders - the main bionitio folder and then the ones for each of the languages. 
 
-## How to update the README for each language
+Clone all the repositories using the bionitio git wrapper:
+
+```
+bs=$BIONITIO_SRC
+mkdir $SCRATCH_DIR
+cd $SCRATCH_DIR
+${bs}/githelper/bionitio-git.sh -c clone
+```
+
+Or, if you already have cloned the repositories, then you can pull their updates:
+```
+${bs}/githelper/bionitio-git.sh -c pull 
+```
+
+## Make changes
+
+Example: making changes to the README files for each language. 
 
 The README for each language is built from a template, plus extra language-specific information. This information is held in several files within language/readme_includes folder, such as help.md, install.md etc. 
 
