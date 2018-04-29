@@ -93,7 +93,7 @@ Your project includes a README.md file.
 * Navigate to the folder in which you want to run your virtual environment.
 * Set up a virtual environment called "bionitio_dev":
 ```
-python3 -m venv bionitio_dev
+$ python3 -m venv bionitio_dev
 ```
 * Activate this environment:
 ```
