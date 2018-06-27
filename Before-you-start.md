@@ -22,6 +22,9 @@ If not, go to: [https://www.python.org/downloads/](https://www.python.org/downlo
 
 ## Check you have git installed
 
+In your terminal, type `git --version`
+
+If you don't have git, you can install it [here](https://git-scm.com/downloads).
 
 
 
