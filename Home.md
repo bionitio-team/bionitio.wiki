@@ -4,4 +4,4 @@ Welcome to the bionitio wiki!
 
 [Set up a project with bionitio](https://github.com/bionitio-team/bionitio/wiki/How-to-set-up-a-new-bionitio-project)
 
-[Developers: contribute to bionitio](https://github.com/bionitio-team/bionitio/wiki/How-to-modify-the-bionitio-project)
+[Developers: Contribute to bionitio](https://github.com/bionitio-team/bionitio/wiki/How-to-modify-the-bionitio-project)
