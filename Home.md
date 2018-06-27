@@ -1,6 +1,6 @@
 Welcome to the bionitio wiki!
 
-[Preparation](https://github.com/bionitio-team/bionitio/wiki/Before-you-start).
+[Set up project requirements](https://github.com/bionitio-team/bionitio/wiki/Before-you-start)
 
 [Setting up a project with bionitio](https://github.com/bionitio-team/bionitio/wiki/How-to-set-up-a-new-bionitio-project)
 
