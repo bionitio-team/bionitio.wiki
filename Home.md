@@ -1,7 +1,7 @@
 Welcome to the bionitio wiki!
 
-Before you start, click [here](https://github.com/bionitio-team/bionitio/wiki/Before-you-start).
+[Preparation](https://github.com/bionitio-team/bionitio/wiki/Before-you-start).
 
-To set up a project, click [here](https://github.com/bionitio-team/bionitio/wiki/How-to-set-up-a-new-bionitio-project).
+[Setting up a project with bionitio](https://github.com/bionitio-team/bionitio/wiki/How-to-set-up-a-new-bionitio-project)
 
-To modify the bionitio tool itself, click [here](https://github.com/bionitio-team/bionitio/wiki/How-to-modify-the-bionitio-project).
+For Bionitio developers:[contributing to the project](https://github.com/bionitio-team/bionitio/wiki/How-to-modify-the-bionitio-project)
