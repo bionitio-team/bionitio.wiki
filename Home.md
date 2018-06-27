@@ -1,6 +1,6 @@
 Welcome to the bionitio wiki!
 
-[Set up your computer](https://github.com/bionitio-team/bionitio/wiki/Before-you-start)
+[Set up your computer](https://github.com/bionitio-team/bionitio/wiki/Set-up-your-computer)
 
 [Set up a project with bionitio](https://github.com/bionitio-team/bionitio/wiki/How-to-set-up-a-new-bionitio-project)
 
