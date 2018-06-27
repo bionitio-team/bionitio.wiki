@@ -1,5 +1,3 @@
-## Bionitio - how do I change it?
-
 The Bionitio tool sets up a template for tools in various languages. 
 
 * Bionitio projects can be set up for various languages, and modified to do bioinformatics tasks. 
