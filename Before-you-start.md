@@ -1,5 +1,3 @@
-# Things to do before you start
-
 ## Are you using a Windows computer? 
 
 If it has unix on it (e.g. Windows 10), then proceed. If not, you may need to log in to a unix computer (e.g., using Putty). 
